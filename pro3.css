@@ -1,0 +1,13 @@
+.box {
+    height:200px;
+    width:200px;
+    background-color:green;
+    border: 10px blue solid;
+    background-image: url("image.png");
+    border-radius: 50%;
+    /* position: relative; */
+    /* position: absolute; */
+    /* position: fixed; */
+    position:sticky;
+    top:100px;
+}
